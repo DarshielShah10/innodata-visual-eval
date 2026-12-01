@@ -1,0 +1,653 @@
+[
+  {
+    "task_id": "unlabeled_bar_compare_easy_financial_1000",
+    "seed": 1000,
+    "family": "unlabeled_bar_compare",
+    "difficulty": "easy",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\unlabeled_bar_compare_easy_financial_1000.png",
+    "question": "Looking at the bar chart, what is the absolute difference between 'Q2-25' and 'Q4-24'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 22.0,
+    "tolerance": 5.0,
+    "rel_tolerance": 0.12,
+    "underlying_data": {
+      "labels": [
+        "Q3-24",
+        "Q4-24",
+        "Q1-25",
+        "Q2-25"
+      ],
+      "values": [
+        56.0,
+        85.0,
+        80.0,
+        63.0
+      ],
+      "pair": [
+        "Q2-25",
+        "Q4-24"
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.45,
+      "x_rotation": 0,
+      "dpi": 150
+    }
+  },
+  {
+    "task_id": "unlabeled_bar_compare_medium_clinical_1001",
+    "seed": 1001,
+    "family": "unlabeled_bar_compare",
+    "difficulty": "medium",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\unlabeled_bar_compare_medium_clinical_1001.png",
+    "question": "Looking at the bar chart, what is the absolute difference between 'Day 2' and 'ER-Fast'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 5.0,
+    "tolerance": 7.0,
+    "rel_tolerance": 0.12,
+    "underlying_data": {
+      "labels": [
+        "Ward A",
+        "Ward C",
+        "ER-Fast",
+        "Day 1",
+        "Day 2",
+        "Day 5"
+      ],
+      "values": [
+        27.0,
+        22.0,
+        70.0,
+        32.0,
+        65.0,
+        53.0
+      ],
+      "pair": [
+        "Day 2",
+        "ER-Fast"
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.32,
+      "x_rotation": 35,
+      "dpi": 140
+    }
+  },
+  {
+    "task_id": "unlabeled_bar_compare_hard_financial_1002",
+    "seed": 1002,
+    "family": "unlabeled_bar_compare",
+    "difficulty": "hard",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\unlabeled_bar_compare_hard_financial_1002.png",
+    "question": "Looking at the bar chart, what is the absolute difference between 'Q4-24' and 'Q2-25'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 36.0,
+    "tolerance": 7.0,
+    "rel_tolerance": 0.12,
+    "underlying_data": {
+      "labels": [
+        "Q4-24",
+        "Q1-25",
+        "Q2-25",
+        "Q3-25",
+        "Q4-25",
+        "North",
+        "South",
+        "East"
+      ],
+      "values": [
+        88.0,
+        78.0,
+        52.0,
+        29.0,
+        24.0,
+        47.0,
+        83.0,
+        93.0
+      ],
+      "pair": [
+        "Q4-24",
+        "Q2-25"
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.22,
+      "x_rotation": 55,
+      "dpi": 130
+    }
+  },
+  {
+    "task_id": "dual_axis_crossover_easy_clinical_1003",
+    "seed": 1003,
+    "family": "dual_axis_crossover",
+    "difficulty": "easy",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\dual_axis_crossover_easy_clinical_1003.png",
+    "question": "Using the right-hand y-axis (Lactate (mmol/L)), at which time point (T1..T5) does Lactate (mmol/L) reach its highest value? Reply with the time point label only (e.g., T3).",
+    "answer_type": "category",
+    "ground_truth": "T5",
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "x_labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "left_label": "Systolic BP (mmHg)",
+      "left_vals": [
+        187.6,
+        212.4,
+        298.1,
+        357.9,
+        390.8
+      ],
+      "right_label": "Lactate (mmol/L)",
+      "right_vals": [
+        7.42,
+        4.55,
+        6.48,
+        9.28,
+        10.479999999999999
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.45,
+      "x_rotation": 0,
+      "dpi": 150
+    }
+  },
+  {
+    "task_id": "dual_axis_crossover_medium_financial_1004",
+    "seed": 1004,
+    "family": "dual_axis_crossover",
+    "difficulty": "medium",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\dual_axis_crossover_medium_financial_1004.png",
+    "question": "Using the right-hand y-axis (Churn Rate (%)), at which time point (T1..T7) does Churn Rate (%) reach its highest value? Reply with the time point label only (e.g., T3).",
+    "answer_type": "category",
+    "ground_truth": "T1",
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "x_labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7"
+      ],
+      "left_label": "Active Accounts (k)",
+      "left_vals": [
+        120.3,
+        166.9,
+        169.9,
+        257.0,
+        343.4,
+        421.4,
+        165.2
+      ],
+      "right_label": "Churn Rate (%)",
+      "right_vals": [
+        9.389999999999999,
+        4.06,
+        8.19,
+        6.81,
+        3.61,
+        2.3,
+        5.69
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.32,
+      "x_rotation": 0,
+      "dpi": 140
+    }
+  },
+  {
+    "task_id": "dual_axis_crossover_hard_clinical_1005",
+    "seed": 1005,
+    "family": "dual_axis_crossover",
+    "difficulty": "hard",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\dual_axis_crossover_hard_clinical_1005.png",
+    "question": "Using the right-hand y-axis (Lactate (mmol/L)), at which time point (T1..T9) does Lactate (mmol/L) reach its highest value? Reply with the time point label only (e.g., T3).",
+    "answer_type": "category",
+    "ground_truth": "T8",
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "x_labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "left_label": "Systolic BP (mmHg)",
+      "left_vals": [
+        149.6,
+        455.0,
+        223.4,
+        349.9,
+        420.5,
+        471.6,
+        178.4,
+        298.8,
+        378.1
+      ],
+      "right_label": "Lactate (mmol/L)",
+      "right_vals": [
+        4.55,
+        9.08,
+        3.28,
+        7.01,
+        5.72,
+        5.35,
+        9.15,
+        10.35,
+        3.25
+      ]
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.22,
+      "x_rotation": 25,
+      "dpi": 130
+    }
+  },
+  {
+    "task_id": "stacked_bar_composition_easy_financial_1006",
+    "seed": 1006,
+    "family": "stacked_bar_composition",
+    "difficulty": "easy",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\stacked_bar_composition_easy_financial_1006.png",
+    "question": "In the stacked bar chart, what is the value of ONLY the 'Licenses' segment (middle layer) for 'Q3-25'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 26.0,
+    "tolerance": 5.0,
+    "rel_tolerance": 0.15,
+    "underlying_data": {
+      "labels": [
+        "Q2-25",
+        "Q3-25",
+        "Q4-25",
+        "North"
+      ],
+      "series": {
+        "Cloud": [
+          23.0,
+          19.0,
+          30.0,
+          32.0
+        ],
+        "Licenses": [
+          23.0,
+          26.0,
+          22.0,
+          31.0
+        ],
+        "Services": [
+          29.0,
+          16.0,
+          18.0,
+          21.0
+        ]
+      },
+      "target_category": "Q3-25",
+      "target_series": "Licenses"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.45,
+      "x_rotation": 0,
+      "dpi": 150
+    }
+  },
+  {
+    "task_id": "stacked_bar_composition_medium_clinical_1007",
+    "seed": 1007,
+    "family": "stacked_bar_composition",
+    "difficulty": "medium",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\stacked_bar_composition_medium_clinical_1007.png",
+    "question": "In the stacked bar chart, what is the value of ONLY the 'Moderate' segment (middle layer) for 'Day 5'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 20.0,
+    "tolerance": 8.0,
+    "rel_tolerance": 0.15,
+    "underlying_data": {
+      "labels": [
+        "Ward A",
+        "Day 1",
+        "Day 2",
+        "Day 3",
+        "Day 5"
+      ],
+      "series": {
+        "Mild": [
+          29.0,
+          17.0,
+          37.0,
+          36.0,
+          26.0
+        ],
+        "Moderate": [
+          35.0,
+          20.0,
+          23.0,
+          25.0,
+          20.0
+        ],
+        "Severe": [
+          11.0,
+          12.0,
+          30.0,
+          32.0,
+          22.0
+        ]
+      },
+      "target_category": "Day 5",
+      "target_series": "Moderate"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.32,
+      "x_rotation": 35,
+      "dpi": 140
+    }
+  },
+  {
+    "task_id": "stacked_bar_composition_hard_financial_1008",
+    "seed": 1008,
+    "family": "stacked_bar_composition",
+    "difficulty": "hard",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\stacked_bar_composition_hard_financial_1008.png",
+    "question": "In the stacked bar chart, what is the value of ONLY the 'Licenses' segment (middle layer) for 'Q2-25'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 44.0,
+    "tolerance": 8.0,
+    "rel_tolerance": 0.15,
+    "underlying_data": {
+      "labels": [
+        "Q4-24",
+        "Q1-25",
+        "Q2-25",
+        "Q3-25",
+        "Q4-25",
+        "North"
+      ],
+      "series": {
+        "Cloud": [
+          19.0,
+          27.0,
+          35.0,
+          28.0,
+          20.0,
+          17.0
+        ],
+        "Licenses": [
+          44.0,
+          22.0,
+          44.0,
+          21.0,
+          40.0,
+          25.0
+        ],
+        "Services": [
+          19.0,
+          25.0,
+          10.0,
+          34.0,
+          16.0,
+          20.0
+        ]
+      },
+      "target_category": "Q2-25",
+      "target_series": "Licenses"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.22,
+      "x_rotation": 55,
+      "dpi": 130
+    }
+  },
+  {
+    "task_id": "truncated_axis_trap_easy_clinical_1009",
+    "seed": 1009,
+    "family": "truncated_axis_trap",
+    "difficulty": "easy",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\truncated_axis_trap_easy_clinical_1009.png",
+    "question": "Based on the actual numeric values on the y-axis, is the value for 'Ward A' more than 1.5 times the value for 'Day 1'? Reply with 'Yes' or 'No' only.",
+    "answer_type": "boolean",
+    "ground_truth": false,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "labels": [
+        "Ward A",
+        "ICU-1",
+        "Cardio",
+        "Day 1"
+      ],
+      "values": [
+        90.5,
+        88.0,
+        85.0,
+        83.0
+      ],
+      "y_lim": [
+        81.0,
+        92.0
+      ],
+      "true_ratio": 1.09
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.45,
+      "x_rotation": 0,
+      "dpi": 150,
+      "y_axis_truncated_at": 81.0
+    }
+  },
+  {
+    "task_id": "truncated_axis_trap_medium_financial_1010",
+    "seed": 1010,
+    "family": "truncated_axis_trap",
+    "difficulty": "medium",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\truncated_axis_trap_medium_financial_1010.png",
+    "question": "Based on the actual numeric values on the y-axis, is the value for 'East' more than 1.5 times the value for 'South'? Reply with 'Yes' or 'No' only.",
+    "answer_type": "boolean",
+    "ground_truth": false,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "labels": [
+        "Q4-25",
+        "North",
+        "South",
+        "East"
+      ],
+      "values": [
+        83.0,
+        86.0,
+        81.0,
+        88.5
+      ],
+      "y_lim": [
+        79.0,
+        90.0
+      ],
+      "true_ratio": 1.09
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.32,
+      "x_rotation": 0,
+      "dpi": 140,
+      "y_axis_truncated_at": 79.0
+    }
+  },
+  {
+    "task_id": "truncated_axis_trap_hard_clinical_1011",
+    "seed": 1011,
+    "family": "truncated_axis_trap",
+    "difficulty": "hard",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\truncated_axis_trap_hard_clinical_1011.png",
+    "question": "Based on the actual numeric values on the y-axis, is the value for 'Cardio' more than 1.5 times the value for 'Day 4'? Reply with 'Yes' or 'No' only.",
+    "answer_type": "boolean",
+    "ground_truth": false,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.0,
+    "underlying_data": {
+      "labels": [
+        "Ward B",
+        "Ward D",
+        "Cardio",
+        "Day 4"
+      ],
+      "values": [
+        82.0,
+        85.0,
+        87.5,
+        80.0
+      ],
+      "y_lim": [
+        78.0,
+        89.0
+      ],
+      "true_ratio": 1.09
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.22,
+      "x_rotation": 25,
+      "dpi": 130,
+      "y_axis_truncated_at": 78.0
+    }
+  },
+  {
+    "task_id": "log_scale_trend_easy_financial_1012",
+    "seed": 1012,
+    "family": "log_scale_trend",
+    "difficulty": "easy",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\log_scale_trend_easy_financial_1012.png",
+    "question": "On this logarithmic y-axis chart, approximately what is the value at 'W4'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 1811.8,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.25,
+    "underlying_data": {
+      "x_labels": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "values": [
+        13.9,
+        85.9,
+        264.0,
+        1811.8,
+        6282.3
+      ],
+      "target": "W4"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.45,
+      "x_rotation": 0,
+      "dpi": 150,
+      "y_scale": "log10"
+    }
+  },
+  {
+    "task_id": "log_scale_trend_medium_clinical_1013",
+    "seed": 1013,
+    "family": "log_scale_trend",
+    "difficulty": "medium",
+    "domain": "clinical",
+    "image_path": "outputs_gemini\\images\\log_scale_trend_medium_clinical_1013.png",
+    "question": "On this logarithmic y-axis chart, approximately what is the value at 'W2'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 39.2,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.35,
+    "underlying_data": {
+      "x_labels": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6"
+      ],
+      "values": [
+        19.4,
+        39.2,
+        195.8,
+        555.0,
+        2206.1,
+        5270.6
+      ],
+      "target": "W2"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.32,
+      "x_rotation": 0,
+      "dpi": 140,
+      "y_scale": "log10"
+    }
+  },
+  {
+    "task_id": "log_scale_trend_hard_financial_1014",
+    "seed": 1014,
+    "family": "log_scale_trend",
+    "difficulty": "hard",
+    "domain": "financial",
+    "image_path": "outputs_gemini\\images\\log_scale_trend_hard_financial_1014.png",
+    "question": "On this logarithmic y-axis chart, approximately what is the value at 'W3'? Reply with a single number only.",
+    "answer_type": "numeric",
+    "ground_truth": 153.5,
+    "tolerance": 0.0,
+    "rel_tolerance": 0.35,
+    "underlying_data": {
+      "x_labels": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "values": [
+        15.2,
+        45.6,
+        153.5,
+        444.4,
+        864.5,
+        1934.4,
+        7998.3
+      ],
+      "target": "W3"
+    },
+    "visual_knobs": {
+      "grid_alpha": 0.22,
+      "x_rotation": 25,
+      "dpi": 130,
+      "y_scale": "log10"
+    }
+  }
+]

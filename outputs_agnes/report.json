@@ -1,0 +1,199 @@
+{
+  "total_evaluated": 15,
+  "total_correct": 13,
+  "overall_accuracy_pct": 86.67,
+  "accuracy_by_family_pct": {
+    "dual_axis_crossover": 100.0,
+    "log_scale_trend": 100.0,
+    "stacked_bar_composition": 100.0,
+    "truncated_axis_trap": 100.0,
+    "unlabeled_bar_compare": 33.33
+  },
+  "accuracy_by_difficulty_pct": {
+    "easy": 100.0,
+    "medium": 80.0,
+    "hard": 80.0
+  },
+  "results": [
+    {
+      "task_id": "unlabeled_bar_compare_easy_financial_1000",
+      "family": "unlabeled_bar_compare",
+      "difficulty": "easy",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "24",
+      "parsed_answer": 24.0,
+      "ground_truth": 22.0,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2392.86
+    },
+    {
+      "task_id": "unlabeled_bar_compare_medium_clinical_1001",
+      "family": "unlabeled_bar_compare",
+      "difficulty": "medium",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "15",
+      "parsed_answer": 15.0,
+      "ground_truth": 5.0,
+      "is_correct": false,
+      "error_reason": "expected 5.0 (\u00b17.00), got 15.0",
+      "latency_ms": 2608.64
+    },
+    {
+      "task_id": "unlabeled_bar_compare_hard_financial_1002",
+      "family": "unlabeled_bar_compare",
+      "difficulty": "hard",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "45",
+      "parsed_answer": 45.0,
+      "ground_truth": 36.0,
+      "is_correct": false,
+      "error_reason": "expected 36.0 (\u00b17.00), got 45.0",
+      "latency_ms": 2448.65
+    },
+    {
+      "task_id": "dual_axis_crossover_easy_clinical_1003",
+      "family": "dual_axis_crossover",
+      "difficulty": "easy",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "T5",
+      "parsed_answer": "T5",
+      "ground_truth": "T5",
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 10979.1
+    },
+    {
+      "task_id": "dual_axis_crossover_medium_financial_1004",
+      "family": "dual_axis_crossover",
+      "difficulty": "medium",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "T1",
+      "parsed_answer": "T1",
+      "ground_truth": "T1",
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2379.38
+    },
+    {
+      "task_id": "dual_axis_crossover_hard_clinical_1005",
+      "family": "dual_axis_crossover",
+      "difficulty": "hard",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "T8",
+      "parsed_answer": "T8",
+      "ground_truth": "T8",
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2849.67
+    },
+    {
+      "task_id": "stacked_bar_composition_easy_financial_1006",
+      "family": "stacked_bar_composition",
+      "difficulty": "easy",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "25",
+      "parsed_answer": 25.0,
+      "ground_truth": 26.0,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 3929.76
+    },
+    {
+      "task_id": "stacked_bar_composition_medium_clinical_1007",
+      "family": "stacked_bar_composition",
+      "difficulty": "medium",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "20",
+      "parsed_answer": 20.0,
+      "ground_truth": 20.0,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2758.02
+    },
+    {
+      "task_id": "stacked_bar_composition_hard_financial_1008",
+      "family": "stacked_bar_composition",
+      "difficulty": "hard",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "45",
+      "parsed_answer": 45.0,
+      "ground_truth": 44.0,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 4541.08
+    },
+    {
+      "task_id": "truncated_axis_trap_easy_clinical_1009",
+      "family": "truncated_axis_trap",
+      "difficulty": "easy",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "No",
+      "parsed_answer": false,
+      "ground_truth": false,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2148.05
+    },
+    {
+      "task_id": "truncated_axis_trap_medium_financial_1010",
+      "family": "truncated_axis_trap",
+      "difficulty": "medium",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "No",
+      "parsed_answer": false,
+      "ground_truth": false,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 36926.67
+    },
+    {
+      "task_id": "truncated_axis_trap_hard_clinical_1011",
+      "family": "truncated_axis_trap",
+      "difficulty": "hard",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "No",
+      "parsed_answer": false,
+      "ground_truth": false,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 6524.62
+    },
+    {
+      "task_id": "log_scale_trend_easy_financial_1012",
+      "family": "log_scale_trend",
+      "difficulty": "easy",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "2000",
+      "parsed_answer": 2000.0,
+      "ground_truth": 1811.8,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 2260.97
+    },
+    {
+      "task_id": "log_scale_trend_medium_clinical_1013",
+      "family": "log_scale_trend",
+      "difficulty": "medium",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "40",
+      "parsed_answer": 40.0,
+      "ground_truth": 39.2,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 3690.28
+    },
+    {
+      "task_id": "log_scale_trend_hard_financial_1014",
+      "family": "log_scale_trend",
+      "difficulty": "hard",
+      "model_name": "agnes-3.0-flash",
+      "raw_response": "200",
+      "parsed_answer": 200.0,
+      "ground_truth": 153.5,
+      "is_correct": true,
+      "error_reason": null,
+      "latency_ms": 3952.26
+    }
+  ]
+}

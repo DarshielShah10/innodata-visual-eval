@@ -1,0 +1,200 @@
+[
+  {
+    "task_id": "unlabeled_bar_compare_easy_financial_2026",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "unlabeled_bar_compare_medium_clinical_2027",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "unlabeled_bar_compare_hard_financial_2028",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "dual_axis_crossover_easy_clinical_2029",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "dual_axis_crossover_medium_financial_2030",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "dual_axis_crossover_hard_clinical_2031",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "stacked_bar_composition_easy_financial_2032",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "stacked_bar_composition_medium_clinical_2033",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "stacked_bar_composition_hard_financial_2034",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "truncated_axis_trap_easy_clinical_2035",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "truncated_axis_trap_medium_financial_2036",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "truncated_axis_trap_hard_clinical_2037",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "log_scale_trend_easy_financial_2038",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "log_scale_trend_medium_clinical_2039",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "log_scale_trend_hard_financial_2040",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "multi_series_crossing_easy_clinical_2041",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "multi_series_crossing_medium_financial_2042",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  },
+  {
+    "task_id": "multi_series_crossing_hard_clinical_2043",
+    "passed": true,
+    "checks": {
+      "image_exists": true,
+      "image_readable_nonblank": true,
+      "question_nonempty": true,
+      "ground_truth_consistent": true
+    },
+    "errors": []
+  }
+]
