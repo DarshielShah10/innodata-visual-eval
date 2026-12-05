@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run ChartEval-Synth Demo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\run_demo.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
